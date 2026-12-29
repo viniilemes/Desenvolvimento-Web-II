@@ -1,2 +1,7 @@
 # Ignorar dependências
 node_modules/
+
+# Configurações locais
+.env
+.env.*
+!.env.example
